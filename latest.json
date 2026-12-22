@@ -1,7 +1,10 @@
 {
-  "version": "1.5.16",
-  "date": "Nov 4, 2026",
+  "version": "1.5.17",
+  "date": "Dec 22, 2026",
   "notes": [
-    "Group headings that are printed without dates (like \"Permitting\", \"Design Work\" or \"Preconstruction\") now come in as headings, with the tasks grouped under them. Their dates are the earliest start and latest finish of the tasks under them. Before, these headings were left out, so the tasks had no grouping."
+    "New \"Open recent\" button next to Settings. It lists the last 5 schedules you closed; click one to open it again without finding the file. Its name and previous version come back with it.",
+    "Closing a schedule with the x on its tab now keeps it in that list. To delete one for good, use Remove in Manage jobs.",
+    "The list starts out empty: schedules closed before this version weren't kept, so open those from their files once more.",
+    "Save User Settings backups now include the recently closed schedules too."
   ]
 }
