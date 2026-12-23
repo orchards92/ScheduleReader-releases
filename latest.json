@@ -1,10 +1,7 @@
 {
-  "version": "1.5.17",
-  "date": "Dec 22, 2026",
+  "version": "1.5.18",
+  "date": "Dec 23, 2026",
   "notes": [
-    "New \"Open recent\" button next to Settings. It lists the last 5 schedules you closed; click one to open it again without finding the file. Its name and previous version come back with it.",
-    "Closing a schedule with the x on its tab now keeps it in that list. To delete one for good, use Remove in Manage jobs.",
-    "The list starts out empty: schedules closed before this version weren't kept, so open those from their files once more.",
-    "Save User Settings backups now include the recently closed schedules too."
+    "Fixed the selected task's name overlapping its dates when the window is narrow. The dates now move to their own line below the name when there isn't room for both."
   ]
 }
